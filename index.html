@@ -1,29 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>habakuk007</title>
+<title>Stefans Projekte</title>
+<meta name="description" content="WordPress-Plugins und ihre Dokumentation.">
 <style>
-:root{color-scheme:light dark;--fg:#1d2327;--bg:#fff;--link:#5b21b6;--line:#d0d4d9}
-@media (prefers-color-scheme:dark){:root{--fg:#e6e8ea;--bg:#16181a;--link:#c4b5fd;--line:#3a3f44}}
-body{margin:0;font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg);background:var(--bg)}
-main{max-width:40rem;margin:0 auto;padding:2rem 1rem}
-a{color:var(--link)}a:focus-visible{outline:3px solid currentColor;outline-offset:2px}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--bg);padding:.5rem}
-ul{padding:0;list-style:none}li{border-top:1px solid var(--line);padding:.75rem 0}li:last-child{border-bottom:1px solid var(--line)}
+/* Farben, Schriften und Formen nach dem Design der Familie Wagner. Keine externen Schriften. */
+:root{
+  color-scheme:light dark;
+  --sun:#ffe600;--on-sun:#1b1a14;--wappen-blau:#1d3f8c;
+  --surface-100:#fffff0;--surface-200:#f4f2d4;--ink:#1b1a14;--ink-muted:#5a5744;
+  --link:#5c5a00;--border:#8a8660;--focus:#1b1a14;
+  --serif:"Vollkorn",Georgia,"Times New Roman",serif;
+  --display:"Halbstark","Arial Narrow",Impact,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --surface-100:#16150f;--surface-200:#25231a;--ink:#fbfae6;--ink-muted:#c9c6a8;
+  --link:#ffe600;--border:#8f8b62;--focus:#ffe600;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface-100);color:var(--ink);font:17px/26px var(--serif)}
+a{color:var(--link);text-decoration:underline;text-underline-offset:.15em}
+a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;background:var(--surface-200);padding:8px 12px;z-index:1}
+main{max-width:42rem;margin:0 auto;padding:32px 16px 64px}
+.title{background:var(--sun);color:var(--on-sun);border-radius:0;padding:48px 32px;margin:0 0 32px}
+.title a{color:var(--on-sun)}.title a:focus-visible{outline-color:var(--on-sun)}
+h1{margin:0 0 16px;font:400 clamp(44px,12vw,72px)/1 var(--display);color:var(--wappen-blau);text-transform:none}
+.title p{margin:0;font-size:20px;line-height:30px}
+h2{font:600 28px/34px var(--serif);margin:48px 0 16px}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.card{background:var(--surface-200);border-radius:8px;padding:24px}
+.card h3{margin:0 0 8px;font:600 22px/30px var(--serif)}
+.card p{margin:0 0 8px}.card p:last-child{margin:0}
+.meta{color:var(--ink-muted);font-size:14px;line-height:20px;font-weight:500}
+.mark{background:linear-gradient(transparent 55%,var(--sun) 55%,var(--sun) 92%,transparent 92%);color:inherit;padding:0 .1em}
+@media (prefers-color-scheme:dark){.mark{color:var(--ink)}}
+footer{border-top:1px solid var(--border);margin-top:48px;padding-top:16px}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<main id="main">
-<h1>habakuk007</h1>
-<p>Projects and their documentation.</p>
-<ul>
-<li><a href="Gulo-link-in-bio-Wordpress-Plugin/">Gulo Link-in-Bio</a>: documentation of the free link-in-bio plugin for WordPress (user guide, administrator guide).</li>
-<li><a href="evangtermine/">evangtermine</a></li>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<main id="inhalt">
+<header class="title">
+<h1>Stefans Projekte</h1>
+<p>WordPress-Plugins und ihre Dokumentation. Mehr vom Netz und mir gibt es auf <a href="https://trumpkin.de/">trumpkin.de</a>.</p>
+</header>
+
+<h2>Plugins</h2>
+<ul class="cards">
+<li class="card">
+<h3><a href="Gulo-link-in-bio-Wordpress-Plugin/">Gulo Link-in-Bio</a></h3>
+<p>Eine Link-in-Bio-Seite für die eigene WordPress-Website: Foto, Kurztext, Buttons und Social-Icons, <span class="mark">ohne Tracking</span> und ohne externe Dienste. Ein Linktree, nur zu Hause.</p>
+<p class="meta">Anleitung für Anwender und Administratoren in Englisch, Deutsch, Französisch, Spanisch und Ukrainisch</p>
+</li>
+<li class="card">
+<h3><a href="evangtermine/">Evangelische Termine</a></h3>
+<p>Zeigt die Veranstaltungen aus dem evangelischen Veranstaltungskalender auf der eigenen Website, per Shortcode oder Widget, auch als Teaser, Panels oder Mini-Kalender.</p>
+<p class="meta">Dokumentation auf Deutsch, Hinweise für Entwickler auf Englisch</p>
+</li>
 </ul>
-<p><a href="https://github.com/habakuk007">habakuk007 on GitHub</a></p>
+
+<h2>Mehr</h2>
+<ul class="cards">
+<li class="card">
+<h3><a href="https://trumpkin.de/">Stefans Netzplatz</a></h3>
+<p>Das Netz und ich: mein persönlicher Blog.</p>
+</li>
+</ul>
+
+<footer><p class="meta">Diese Seite setzt keine Cookies, lädt nichts von fremden Servern und zählt niemanden.</p></footer>
 </main>
 </body>
 </html>
